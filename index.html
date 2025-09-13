@@ -6,19 +6,13 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
     <link rel="stylesheet" href="style.css">
     <title>Resume Builder</title>
-
-    
-   
 </head>
 <body>
     <div class="container" id="cv-form">
         <h1 class="text-center my-2">Resume Generator</h1>
-        <p class="text-center">By Gopal Jee</p>
         
         <div class="row">
-
             <div class="col-md-6">
-
                 <h3>Personal Information</h3>
 
                 <div class="form-group mt-2">
@@ -38,27 +32,27 @@
 
                 <div class="form-group mt-3">
                     <label for="">Select your photo</label>
-                    <input id="imgField" type="file" class="form-control" />
+                    <input id="imgField" type="file" class="form-control">
                 </div>
 
-                <p class="text-secondar my-3">Important Links</p>
+                <p class="text-secondary my-3">Important Links</p>
 
                 <div class="form-group mt-2">
-                    <label for="fbField">Facebook </label>
+                    <label for="fbField">Facebook</label>
                     <input type="text" id="fbField" placeholder="enter here" class="form-control" />
                 </div>
 
                 <div class="form-group mt-2">
-                    <label for="instaField">Instagram </label>
+                    <label for="instaField">Instagram</label>
                     <input type="text" id="instaField" placeholder="enter here" class="form-control" />
                 </div>
 
                 <div class="form-group mt-2">
-                    <label for="linkedField">LinkedIn </label>
+                    <label for="linkedField">LinkedIn</label>
                     <input type="text" id="linkedField" placeholder="enter here" class="form-control" />
                 </div>
-
             </div>
+
             <div class="col-md-6">
                 <h3>Professional Information</h3>
 
@@ -84,55 +78,39 @@
                 <div class="container text-center mt-3" id="aqAddButton">
                     <button onclick="addNewAQField()" class="btn btn-dark btn-sm">Add</button>
                 </div>
-
-
             </div>
         </div>
+
         <div class="container text-center mt-3 mb-1">
             <button onclick="generateCV()" class="btn btn-dark btn-lg">Generate CV</button>
         </div>
     </div>
-    
-    <!-- cv template -->
 
-    <div class="container" id="cv-template">
-
+    <!-- CV Template -->
+    <div class="container" id="cv-template" style="display: none;">
         <div class="row py-4">
             <div class="col-md-4 text-center py-5 background">
-                <!-- first col -->
-                <img src="https://t4.ftcdn.net/jpg/00/60/49/77/360_F_60497703_dibqLWSM9hsHYpmCcXnTlGttVwiwcVX6.jpg"
-                alt=""
-                class="img-fluid pfp"
-                id="imgTemplate"
-                >
-
+                <img src="https://t4.ftcdn.net/jpg/00/60/49/77/360_F_60497703_dibqLWSM9hsHYpmCcXnTlGttVwiwcVX6.jpg" alt="" class="img-fluid pfp" id="imgTemplate">
                 <div class="container">
                     <p id="nameT1">Your Name</p>
                     <p id="contactT">+916943XXXXXX</p>
                     <p id="addressT">IET Lucknow 226021</p>
-
                     <hr/>
-
-                    <p id="fbT"><a href="#1">https://www.facebook.com/Dev</a> </p>
-                    <p id="instaT"><a href="#2">https://instagram/Dev</a> </p>
-                    <p id="linkedT"><a href="#3">https://www.linkedin.com/Dev</a> </p>
-
+                    <p id="fbT"><a href="#1">https://www.facebook.com/Dev</a></p>
+                    <p id="instaT"><a href="#2">https://instagram/Dev</a></p>
+                    <p id="linkedT"><a href="#3">https://www.linkedin.com/Dev</a></p>
                 </div>
-
-
             </div>
+
             <div class="col-md-8 py-3">
-                <!-- second col -->
-                <h1 id="nameT2" class="text-center" style="font-weight: 980;">
-                    Dev Singh
-                </h1>
+                <h1 id="nameT2" class="text-center" style="font-weight: 980;">Dev Singh</h1>
 
                 <div class="card mt-4">
                     <div class="card-header background">
                         <h3>Objective</h3>
                     </div>
                     <div class="card-body">
-                        <p id="objectiveT">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos reiciendis asperiores dolor. Praesentium at nihil sapiente ratione. Voluptas, asperiores nihil possimus sapiente illo nam eveniet, ipsum unde eos magnam ab repellendus temporibus mollitia culpa ipsa architecto explicabo excepturi rerum, nobis dolores velit accusantium fugit! Esse fuga tempora quia fugiat temporibus.</p>
+                        <p id="objectiveT">Lorem ipsum dolor sit amet consectetur...</p>
                     </div>
                 </div>
 
@@ -142,9 +120,9 @@
                     </div>
                     <div class="card-body">
                         <ul id="weT">
-                            <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Neque, dolor.</li>
-                            <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Neque, dolor.</li>
-                            <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Neque, dolor.</li>
+                            <li>Experience detail 1</li>
+                            <li>Experience detail 2</li>
+                            <li>Experience detail 3</li>
                         </ul>
                     </div>
                 </div>
@@ -155,20 +133,18 @@
                     </div>
                     <div class="card-body">
                         <ul id="aqT">
-                            <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Neque, dolor.</li>
-                            <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Neque, dolor.</li>
-                            <li>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Neque, dolor.</li>
+                            <li>Qualification detail 1</li>
+                            <li>Qualification detail 2</li>
+                            <li>Qualification detail 3</li>
                         </ul>
                     </div>
                 </div>
+
                 <div class="container mt-3 text-center">
-                    <button onclick="printCV()" class="btn background">
-                        Print CV
-                    </button>
+                    <button onclick="printCV()" class="btn background">Print CV</button>
                 </div>
             </div>
         </div>
-
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
